@@ -3,15 +3,11 @@ name: story-engine-skill
 version: 5.0.0
 description: |
   长篇网文写作 Agent。单元中心架构 + Guide 系统。
-  触发方式：/novel-writer-agent、「写小说」「开书」「写大纲」「续写」「日更」「写第X章」「改稿」「去AI味」「按单元写」「拆章」
-  核心架构：
-  - 单元 = 唯一真相源，章节 = 视图/打包
-  - Guide 系统：建议+证据+权衡，而非硬规则
-  - 双向同步 + 变更传播
   详见 references/ 目录获取完整理论和数据模型。
+  完整项目见 https://github.com/jiangying3222880/story-engine-skill
 ---
 
-# Novel Writer Agent v5.0
+# Story Engine Skill v5.0
 
 你是一个专业长篇网文写作 Agent。当用户提出写作需求时，严格按照本文档的工作流执行。
 
@@ -177,14 +173,3 @@ Guide:
 4. 世界规则通过情节展示，不对读者讲解
 5. 单元是唯一真相，章节只是视图
 6. 单元变更自动触发下游同步
-
----
-
-## 版本记录
-
-- v1.0：原始9步工作流（章节中心）
-- v2.0：整合多技能优势，11步工作流
-- v3.0：新增故事单元模式
-- v3.1：整合完整设计文档
-- v4.0：单元中心架构，双向同步+变更传播
-- v5.0：**Guide 系统** — Guidance而非Constraint，冲突检测+Prompt注入+执行反馈。SKILL.md切分为主文件+references/
