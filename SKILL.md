@@ -1,5 +1,5 @@
 ---
-name: novel-writer-agent
+name: story-engine-skill
 version: 5.0.0
 description: |
   长篇网文写作 Agent。单元中心架构 + Guide 系统。
