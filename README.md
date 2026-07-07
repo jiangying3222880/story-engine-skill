@@ -1,6 +1,29 @@
 # Story Engine Skill
 
-> 长篇网文写作 Agent Skill — [novel-writer-pure](https://github.com/jiangying3222880/novel-writer-pure) 的简化版本
+> 长篇网文写作 Agent Skill — novel-writer-pure 的**活跃配套版本**
+> 
+> 👉 想用代码看实现？去看 sister project [**novel-writer-pure**](https://github.com/jiangying3222880/novel-writer-pure)（PySide6 桌面应用，参考实现）
+> 
+> 💡 这是 novel-writer-pure 的**简化版本**，将核心写作引擎提炼为纯 skill 形式
+
+---
+
+
+## 🌟 Sister Project 关系
+
+| 项目 | 角色 | 活跃度 |
+|------|------|--------|
+| **story-engine-skill** (本项目) | 方法论 / 产品 | ✅ 活跃（每周迭代） |
+| [**novel-writer-pure**](https://github.com/jiangying3222880/novel-writer-pure) | 参考实现 / 代码考古 | 🟡 维护模式（bug fix only） |
+
+**使用建议**：
+
+- 📖 **新手作者** → 从 **本 skill 开始**，5 分钟上手
+- 🔧 **想贡献代码** → 看 **novel-writer-pure** 源码，本 skill 的所有 references/ 都标注了出处
+- 🤖 **想让 AI 跑这套工作流** → 加载本 skill 到 MiMoCode / Claude Code
+- 💻 **想用 GUI 写小说** → 安装 novel-writer-pure（注意：从 v4.0 起为"参考实现"，不再追新功能）
+
+**版本对应**：本 skill v6.0 吸收 novel-writer-pure v4.0 的 Story OS 心智模型（见 [`references/v4_os_references.md`](references/v4_os_references.md)）。
 
 ---
 
@@ -38,10 +61,19 @@ Story Engine Skill 是一个 MiMoCode skill，让 AI Agent 具备长篇网文写
 ~/.config/mimocode/skills/story-engine-skill/
 ├── SKILL.md              # 主文件（Agent 加载）
 └── references/           # 详细参考（按需读取）
-    ├── story-unit-theory.md
-    ├── data-model.md
-    ├── workflow-steps.md
-    └── genre-guide.md
+    ├── story-unit-theory.md    # 单元理论
+    ├── data-model.md           # 数据模型
+    ├── workflow-steps.md       # 工作流步骤
+    ├── genre-guide.md          # 题材指南
+    ├── v4_os_references.md     # Story OS 架构
+    ├── agent-architecture.md   # 8 Agent 协同架构
+    ├── anti-ai-rules.md        # 去 AI 味规则
+    ├── bad-vs-good-examples.md # 坏句/好句对照
+    ├── scene-templates.md      # 场景模板
+    ├── self-review-checklist.md # 自检清单
+    ├── long-form-workflow.md   # 网文连载工作流
+    ├── subsystems.md           # 子系统文档
+    └── voice-blind-test.md     # 角色声音盲读测试
 ```
 
 ---
@@ -70,8 +102,17 @@ Story Engine Skill 是一个 MiMoCode skill，让 AI Agent 具备长篇网文写
 | `SKILL.md` | Agent 行为规范（架构/原则/Guide/工作流） | Agent（每次触发） |
 | `references/story-unit-theory.md` | 单元理论（Scene-Sequel/双时间线/衔接/断章） | Agent（写单元/拆章时） |
 | `references/data-model.md` | 数据模型（单元/段落/章节/因果边） | Agent（建项目时） |
-| `references/workflow-steps.md` | 14步详细工作流 | Agent（写作时） |
+| `references/workflow-steps.md` | 19步详细工作流 | Agent（写作时） |
 | `references/genre-guide.md` | 题材写法指南 | Agent（开新书时） |
+| `references/v4_os_references.md` | Story OS 架构（事件→状态→信号→决策→提示） | Agent（理解心智模型） |
+| `references/agent-architecture.md` | 8 Agent 协同架构详情 | Agent（理解系统设计） |
+| `references/anti-ai-rules.md` | 去 AI 味规则（6大检测项） | Agent（Step5反AI味） |
+| `references/bad-vs-good-examples.md` | 坏句/好句对照（10个精简版） | Agent（写作参考） |
+| `references/scene-templates.md` | 4种场景模板参考 | Agent（场景设计） |
+| `references/self-review-checklist.md` | 写完后7问自检清单 | Agent（Step9.5自检） |
+| `references/long-form-workflow.md` | 网文连载完整工作流 | Agent（连载规划） |
+| `references/subsystems.md` | 子系统详细文档 | Agent（深入理解） |
+| `references/voice-blind-test.md` | 角色声音盲读测试 | Agent（Step10声音评估） |
 
 ---
 
@@ -79,6 +120,7 @@ Story Engine Skill 是一个 MiMoCode skill，让 AI Agent 具备长篇网文写
 
 | 版本 | 变更 |
 |------|------|
+| v6.0 | 吸收 Story OS 心智模型、新增 v4_os_references.md、修复心智 6 问字段歧义 |
 | v5.0 | Guide 系统（建议+证据+权衡）、SKILL.md 切分（787行→151行） |
 | v4.0 | 单元中心架构、双向同步+变更传播 |
 | v3.1 | 整合完整设计文档（双时间线/8种衔接/6种断章） |
