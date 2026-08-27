@@ -1,3 +1,8 @@
+> ⚠️ **已归档 · 仅参考**
+> 本仓库已停止维护，仅作为历史参考保留。
+> 所有能力已融合到 **Novel Engine v1.1**：https://github.com/jiangying3222880/novel-engine
+>
+> 演进路线：novel-writer-jy v5.4（硬约束）→ novel-writer-pure（Python）→ story-engine-skill v6.0（Guide）→ **Novel Engine v1.1**（当前）
 # Story Engine Skill
 
 > 长篇网文写作 Agent Skill — novel-writer-pure 的**活跃配套版本**
